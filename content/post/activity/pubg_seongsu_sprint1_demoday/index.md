@@ -14,6 +14,14 @@ tags = [
 image = "sprint1_demoday_01.jpg"
 +++
 
+![](sprint1_demoday_01.jpg)
+![](sprint1_demoday_02.jpg)
+![](sprint1_demoday_03.jpg)
+![](sprint1_demoday_04.jpg)
+![](sprint1_demoday_05.jpg)
+![](sprint1_demoday_06.jpg)
+![](sprint1_demoday_07.jpg)
+
 PUBG 성수 라운지에서 61315 GAMELAB 스프린트 1 데모데이를 진행했습니다🎮
 이번에는 더 완성도 있게 돌아온 프로젝트들!
 
