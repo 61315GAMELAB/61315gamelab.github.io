@@ -1,6 +1,6 @@
 +++
 title = "61315 × PUBG 성수 스프린트 1 데모데이 🎮"
-date = "2026-11-29"
+date = "2026-12-02"
 draft = false
 description = "PUBG 성수에서 진행한 스프린트 1 데모데이! 더 완성도 있게 돌아온 프로젝트들👾"
 categories = [
