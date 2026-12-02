@@ -14,6 +14,14 @@ tags = [
 image = "mid_demoday_01.jpg"
 +++
 
+![](mid_demoday_01.jpg)
+![](mid_demoday_02.jpg)
+![](mid_demoday_03.jpg)
+![](mid_demoday_04.jpg)
+![](mid_demoday_05.jpg)
+![](mid_demoday_06.jpg)
+![](mid_demoday_07.jpg)
+
 PUBG 성수에서 61315 GAMELAB 중간 데모데이를 진행했습니다!
 
 제작 중인 인디게임을 선보이고, 서로의 게임을 직접 플레이해보는 61315의 중간 데모데이🎮
