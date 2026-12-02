@@ -1,6 +1,6 @@
 +++
 title = "61315 × PUBG 성수 중간 데모데이 🎮"
-date = "2026-10-25"
+date = "2026-12-02"
 draft = false
 description = "PUBG 성수에서 진행한 61315의 중간 데모데이와 배그 대회🔫"
 categories = [
